@@ -8,8 +8,8 @@ SF Metalinter is a Salesforce CLI plugin that analyzes your Salesforce metadata 
 
 ## 📚 Documentation
 
-- [🚀 Getting Started](getting-started.md)
-- [📋 Built-in Rules](built-in-rules.md)
-- [🛠️ Custom Rules](custom-rules.md) - **Create your own linting rules**
-- [🤝 Contributing](../blob/master/DEVELOPMENT.md)
-- [❓ FAQ](discussions.md)
+- [🚀 Getting Started](https://github.com/victorgz/sf-metalinter/wiki/1---Getting-Started)
+- [📋 Built-in Rules](/https://github.com/victorgz/sf-metalinter/wiki/2---Built-in-Rules)
+- [🛠️ Custom Rules](https://github.com/victorgz/sf-metalinter/wiki/3---Custom-Rules) - **Create your own linting rules**
+- [🤝 Contributing](https://github.com/victorgz/sf-metalinter/blob/master/DEVELOPMENT.md)
+- [❓ FAQ](https://github.com/victorgz/sf-metalinter/discussions)

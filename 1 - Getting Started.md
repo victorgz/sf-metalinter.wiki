@@ -49,7 +49,7 @@ sf metalinter lint --path force-app/main/default/objects/,force-app/main/default
 
 ## ⚙️ Configuring the rules
 
-By default, SF Metalinter comes with a predefined set of rules that enforce common Salesforce best practices. You can view all available built-in rules in the [Built-in Rules](built-in-rules.md) documentation.
+By default, SF Metalinter comes with a predefined set of rules that enforce common Salesforce best practices. You can view all available built-in rules in the [Built-in Rules](https://github.com/victorgz/sf-metalinter/wiki/2---Built-in-Rules) documentation.
 
 ### Rules Configuration file
 
@@ -59,7 +59,7 @@ By creating a rules configuration file and passing it as a parameter (`--rules`)
 2. **Include or exclude files** - Control which files are subject to linting for each rule
 3. **Add custom rules** - Create your own linting rules tailored to your organization's needs
 
-To learn how to build custom rules, refer to the [Custom Rules](custom-rules.md) documentation.
+To learn how to build custom rules, refer to the [Custom Rules](https://github.com/victorgz/sf-metalinter/wiki/3---Custom-Rules) documentation.
 
 ### Example of Rules Configuration File
 
