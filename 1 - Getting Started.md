@@ -27,10 +27,12 @@ sf metalinter lint
 
 ### Available Options
 
-| Option | Short | Description | Required |
-|--------|-------|-------------|----------|
-| `--path` | `-p` | Comma-separated list of folders/files to lint | Yes |
-| `--rules` | `-r` | Path to custom rules file (optional) | No |
+| Option | Short | Description | Required | Default | Available Options |
+|--------|-------|-------------|----------|---------|-------------------|
+| `--path` | `-p` | Comma-separated list of folders/files to lint | No | `force-app` | - |
+| `--rules` | `-r` | Path to custom rules file | No | - | - |
+| `--format` | `-f` | Output format for the results | No | - | `json`, `csv` |
+| `--severity` | `-s` | Exit with non-zero code when issues of this severity or higher are found | No | `none` | `error`, `warning`, `info`, `none` |
 
 ### Usage Examples
 ```bash
